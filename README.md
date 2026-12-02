@@ -164,7 +164,5 @@ streamlit run app/app.py
 
 ## 👩‍💻 Author
 
-**Ayushi Shukla**, AI & ML Intern, Codomax Digital Solutions
-Capstone project for the AI & ML Virtual Internship (2026)
-
+**Ayushi Shukla**
 ⭐ If you found this useful, consider starring the repo!
