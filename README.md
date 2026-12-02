@@ -9,7 +9,18 @@
 [![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-FF6B3D)](https://shap.readthedocs.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**[🚀 Live Demo](#)** · **[📊 Results](#-results)** · **[⚙️ Run locally](#️-run-locally)**
+<a href="https://your-app-link.streamlit.app/" target="_blank">
+<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Open_App-FF6B3D?style=for-the-badge&labelColor=0B0D17" alt="Live Demo">
+</a>
+&nbsp;
+<a href="#-results">
+<img src="https://img.shields.io/badge/📊_RESULTS-View_Metrics-5B8CFF?style=for-the-badge&labelColor=0B0D17" alt="Results">
+</a>
+&nbsp;
+<a href="#️-run-locally">
+<img src="https://img.shields.io/badge/⚙️_RUN_LOCALLY-Setup_Guide-2ED3A0?style=for-the-badge&labelColor=0B0D17" alt="Run locally">
+</a>
+
 
 <img src="assets/hero.png" alt="DeliverIQ hero" width="100%">
 
