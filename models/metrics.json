@@ -1,0 +1,67 @@
+{
+  "best_model": "LightGBM (tuned)",
+  "best_params": {
+    "subsample_freq": 1,
+    "subsample": 0.85,
+    "reg_lambda": 5,
+    "num_leaves": 15,
+    "n_estimators": 800,
+    "min_child_samples": 40,
+    "learning_rate": 0.03,
+    "colsample_bytree": 0.7
+  },
+  "results": {
+    "Linear Regression": {
+      "MAE": 2.29,
+      "RMSE": 2.866,
+      "R2": 0.917,
+      "Within_5min_%": 92.12,
+      "CV_MAE": 2.31,
+      "train_sec": 0.2
+    },
+    "Random Forest": {
+      "MAE": 2.767,
+      "RMSE": 3.578,
+      "R2": 0.8706,
+      "Within_5min_%": 84.79,
+      "CV_MAE": 2.893,
+      "train_sec": 4.2
+    },
+    "LightGBM": {
+      "MAE": 2.186,
+      "RMSE": 2.75,
+      "R2": 0.9236,
+      "Within_5min_%": 93.04,
+      "CV_MAE": 2.256,
+      "train_sec": 0.7
+    },
+    "LightGBM (tuned)": {
+      "MAE": 2.116,
+      "RMSE": 2.645,
+      "R2": 0.9293,
+      "Within_5min_%": 93.75,
+      "CV_MAE": 2.188,
+      "train_sec": 22.5
+    }
+  },
+  "n_train": 9600,
+  "n_test": 2400,
+  "features": [
+    "Delivery_person_Age",
+    "Delivery_person_Ratings",
+    "Vehicle_condition",
+    "multiple_deliveries",
+    "distance_km",
+    "order_hour",
+    "pickup_wait_min",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour",
+    "Weather_conditions",
+    "Road_traffic_density",
+    "Type_of_order",
+    "Type_of_vehicle",
+    "Festival",
+    "City_type"
+  ]
+}
