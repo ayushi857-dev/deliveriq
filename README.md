@@ -142,12 +142,6 @@ python src/train.py
 streamlit run app/app.py
 ```
 
-## 🚀 Deploy (free)
-
-1. Push this repo to GitHub.
-2. Go to **[share.streamlit.io](https://share.streamlit.io)**, click **New app**, pick the repo, and set the main file path to `app/app.py`.
-3. Click **Deploy**. The app is live at **[deliveriq-5856ntapgybehhpxdywqgm.streamlit.app](https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/)**.
-
 ## 🧾 Dataset
 
 12,000 orders across 10 Indian cities. The data is **synthetic**: `src/generate_data.py` generates it with realistic patterns (traffic peaks, weather delays, rider effects). Its schema mirrors the public Kaggle *Food Delivery Dataset*, so you can replace `data/raw/food_delivery.csv` with real data and run `train.py` without changing any code.
@@ -170,9 +164,14 @@ streamlit run app/app.py
 
 ## 👩‍💻 Author
 
-**Ayushi Shukla**, AI & ML Intern, Codomax Digital Solutions
-Capstone project for the AI & ML Virtual Internship (2026)
-
-🔗 [GitHub](https://github.com/ayushi857-dev) · 🚀 [Live App](https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/)
-
+**Ayushi Shukla**
+<p align="center">
+  <a href="https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Launch_App-00C853?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+  </a>
+  &nbsp;
+  <a href="https://github.com/ayushi857-dev/deliveriq">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository">
+  </a>
+</p>
 ⭐ If you found this useful, consider starring the repo!
