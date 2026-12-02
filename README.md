@@ -9,18 +9,11 @@
 [![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-FF6B3D)](https://shap.readthedocs.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<a href="https://your-app-link.streamlit.app/" target="_blank">
-<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Open_App-FF6B3D?style=for-the-badge&labelColor=0B0D17" alt="Live Demo">
-</a>
+<a href="https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Open_App-FF6B3D?style=for-the-badge&labelColor=0B0D17" alt="Live Demo" height="42"></a>
 &nbsp;
-<a href="#-results">
-<img src="https://img.shields.io/badge/📊_RESULTS-View_Metrics-5B8CFF?style=for-the-badge&labelColor=0B0D17" alt="Results">
-</a>
+<a href="#results"><img src="https://img.shields.io/badge/📊_RESULTS-View_Metrics-5B8CFF?style=for-the-badge&labelColor=0B0D17" alt="Results" height="42"></a>
 &nbsp;
-<a href="#️-run-locally">
-<img src="https://img.shields.io/badge/⚙️_RUN_LOCALLY-Setup_Guide-2ED3A0?style=for-the-badge&labelColor=0B0D17" alt="Run locally">
-</a>
-
+<a href="#run-locally"><img src="https://img.shields.io/badge/⚙️_RUN_LOCALLY-Setup_Guide-2ED3A0?style=for-the-badge&labelColor=0B0D17" alt="Run locally" height="42"></a>
 
 <img src="assets/hero.png" alt="DeliverIQ hero" width="100%">
 
@@ -45,33 +38,45 @@ A food delivery app shows an ETA the moment you place an order. If the ETA is **
 | 📊 **Analytics cockpit** | Interactive filters, heatmaps, geo map, distributions |
 | 🎨 **Premium UI** | Animated hero, count-up KPIs, glassmorphism cards, dark theme |
 
-## 🖼️ Screenshots
+## 🖼️ App tour
 
-<table>
-<tr>
-<td width="50%"><b>⚡ Predict ETA + SHAP explanation</b><br><img src="assets/predict.png"></td>
-<td width="50%"><b>🧠 Model Lab</b><br><img src="assets/model_lab.png"></td>
-</tr>
-<tr>
-<td><b>🏠 Overview</b><br><img src="assets/overview.png"></td>
-<td><b>🔍 Explore</b><br><img src="assets/explore.png"></td>
-</tr>
-</table>
+<div align="center">
+
+### ⚡ Predict ETA
+<sub>Enter any order and get an instant ETA, a confidence range, a SHAP waterfall that shows <i>why</i>, and a what-if simulator.</sub>
+
+<img src="assets/predict.png" alt="Predict ETA" width="92%">
+
+<br><br>
+
+### 🏠 Overview
+<sub>Hourly demand vs delivery time, a traffic × weather heatmap, the delivery-time distribution and a city pulse map.</sub>
+
+<img src="assets/overview.png" alt="Overview" width="92%">
+
+<br><br>
+
+### 🔍 Explore
+<sub>Filter by city, weather, traffic and vehicle. Every chart and KPI updates instantly, and you can download the filtered data.</sub>
+
+<img src="assets/explore.png" alt="Explore" width="92%">
+
+<br><br>
+
+### 🧠 Model Lab
+<sub>Model leaderboard, global SHAP importance, predicted vs actual, and error analysis.</sub>
+
+<img src="assets/model_lab.png" alt="Model Lab" width="92%">
+
+</div>
 
 ## 🏗️ Architecture
 
-```mermaid
-flowchart LR
-    A[🗂️ Raw orders CSV] --> B[🧹 clean]
-    B --> C[🧪 build_features<br/>distance · peak hour · weekend]
-    C --> D[🔀 ColumnTransformer<br/>scale + one-hot]
-    D --> E[🏋️ 4 models + CV<br/>RandomizedSearch tuning]
-    E --> F[💾 best_model.joblib]
-    F --> G[🎈 Streamlit app]
-    E --> H[🔍 SHAP explainer]
-    H --> G
-```
+<div align="center">
+<img src="assets/architecture.png" alt="DeliverIQ architecture" width="100%">
+</div>
 
+<a id="results"></a>
 ## 📊 Results
 
 All models use the same 80/20 train/test split (9,600 / 2,400 orders).
@@ -116,15 +121,16 @@ deliveriq/
 │   ├── metrics.json
 │   ├── feature_importance.csv
 │   └── test_predictions.csv
-├── assets/                  # README screenshots
+├── assets/                  # README images
 ├── .streamlit/config.toml   # Dark theme
 └── requirements.txt
 ```
 
+<a id="run-locally"></a>
 ## ⚙️ Run locally
 
 ```bash
-git clone https://github.com/<your-username>/deliveriq.git
+git clone https://github.com/ayushi857-dev/deliveriq.git
 cd deliveriq
 python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -140,7 +146,7 @@ streamlit run app/app.py
 
 1. Push this repo to GitHub.
 2. Go to **[share.streamlit.io](https://share.streamlit.io)**, click **New app**, pick the repo, and set the main file path to `app/app.py`.
-3. Click **Deploy**, then paste the live URL into the **Live Demo** link at the top of this README.
+3. Click **Deploy**. The app is live at **[deliveriq-5856ntapgybehhpxdywqgm.streamlit.app](https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/)**.
 
 ## 🧾 Dataset
 
@@ -164,5 +170,9 @@ streamlit run app/app.py
 
 ## 👩‍💻 Author
 
-**Ayushi Shukla**
+**Ayushi Shukla**, AI & ML Intern, Codomax Digital Solutions
+Capstone project for the AI & ML Virtual Internship (2026)
+
+🔗 [GitHub](https://github.com/ayushi857-dev) · 🚀 [Live App](https://deliveriq-5856ntapgybehhpxdywqgm.streamlit.app/)
+
 ⭐ If you found this useful, consider starring the repo!
